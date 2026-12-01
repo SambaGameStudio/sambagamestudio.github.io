@@ -5,8 +5,8 @@ GitHub Pages ile **https://sambagamestudio.github.io** adresinde yayınlanır.
 | Sayfa | Adres | Ne için |
 |---|---|---|
 | `index.html` | https://sambagamestudio.github.io | Stüdyo sayfası (mağazalardaki "web sitesi") |
-| `yorunge/index.html` | https://sambagamestudio.github.io/yorunge/ | Oyun ve destek sayfası (Apple "destek URL'si") |
-| `yorunge/gizlilik.html` | https://sambagamestudio.github.io/yorunge/gizlilik.html | Gizlilik politikası (iki mağaza da ister) |
+| `orbitty/index.html` | https://sambagamestudio.github.io/orbitty/ | Oyun ve destek sayfası (Apple "destek URL'si") |
+| `orbitty/gizlilik.html` | https://sambagamestudio.github.io/orbitty/gizlilik.html | Gizlilik politikası (iki mağaza da ister) |
 | `app-ads.txt` | https://sambagamestudio.github.io/app-ads.txt | AdMob doğrulaması |
 
 ## Yayınlama (bir kez)
@@ -19,5 +19,5 @@ GitHub Pages ile **https://sambagamestudio.github.io** adresinde yayınlanır.
 
 ## Yayınlamadan önce doldurulacaklar
 
-- `ILETISIM_EPOSTASI`: iletişim e-postası (4 yerde; Claude değiştirir)
+- `sambagamestudio@gmail.com`: iletişim e-postası (4 yerde; Claude değiştirir)
 - `app-ads.txt` içindeki `pub-YAYINCI_KIMLIGI`: AdMob → Ayarlar → Hesap bilgileri → **Yayıncı kimliği** (`pub-` ile başlayan)
